@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/toDoList/static/css/main.d2d748e0.css",
+    "main.js": "/toDoList/static/js/main.c297e0f6.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/toDoList/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/WorkSans-Bold.ttf": "/toDoList/static/media/WorkSans-Bold.9f5321e9c73f7117a00d.ttf",
+    "static/media/WorkSans-Thin.ttf": "/toDoList/static/media/WorkSans-Thin.4b1d9bfcdc59d52a283c.ttf",
+    "index.html": "/toDoList/index.html",
+    "main.d2d748e0.css.map": "/toDoList/static/css/main.d2d748e0.css.map",
+    "main.c297e0f6.js.map": "/toDoList/static/js/main.c297e0f6.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/toDoList/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d2d748e0.css",
+    "static/js/main.c297e0f6.js"
+  ]
+}
